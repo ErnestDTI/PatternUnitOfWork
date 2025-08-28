@@ -1,0 +1,7 @@
+﻿services:
+  unitofwork:
+    image: unitofwork
+    build:
+      context: .
+      dockerfile: Dockerfile
+
