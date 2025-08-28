@@ -1,0 +1,25 @@
+# Ignorar archivos de configuración de entorno
+.env
+*.env
+
+# Ignorar archivos de log
+*.log
+
+# Ignorar directorios de sistema
+node_modules/
+dist/
+build/
+
+# Ignorar cachés del editor
+.vscode/
+.idea/
+*.swp
+
+# Ignorar sistemas operativos
+.DS_Store
+Thumbs.db
+
+# Ignorar archivos de compilación (para C#, Java, etc.)
+bin/
+obj/
+out/
